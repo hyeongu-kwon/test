@@ -1,37 +1,37 @@
 {
-  "day": "2026-12-06",
-  "generated_at": "2026-12-06T07:50:00+09:00",
-  "headline": "서울 아파트값 94주 만에 하락 전환, 코스피는 3일 5,518로 6거래일간 17% 반등 — 이번 주 FOMC 주목",
+  "day": "2026-12-07",
+  "generated_at": "2026-12-07T07:50:00+09:00",
+  "headline": "코스피 4일 5% 급락(5,241)·나스닥 2.4% 하락, 미 고용 감소 속 이번 주 FOMC(8~9일) 인상 여부 주목",
   "market": [
     {
-      "title": "코스피 6거래일 연속 상승, 5,518 마감",
-      "summary": "코스피는 12월 3일 5,518.27에 마감해 6거래일 동안 17.47% 반등했고, 외국인·기관이 1조4,790억원을 순매수했습니다. 전력주와 반도체가 강세를 이끌었습니다. 4일 마감은 검색으로 확인하지 못했습니다.",
-      "source": "https://news.mtn.co.kr/article/2026120315431813184"
+      "title": "코스피 4일 5% 급락, 매도 사이드카 발동",
+      "summary": "코스피는 12월 4일 5.01% 내린 5,241.55에 마감해 6거래일 연속 상승이 끊겼고, 코스피200 선물 급락으로 매도 사이드카가 발동됐습니다. 외국인은 1조3,378억원을 순매도했습니다. 앞서 3일에는 5,518.27로 6거래일간 17% 넘게 올랐습니다.",
+      "source": "https://www.segye.com/newsView/20261204511693"
+    },
+    {
+      "title": "뉴욕증시 AI주 매도, 나스닥 2.4% 하락",
+      "summary": "4일 S&P500은 약 1.5% 내린 7,297.07, 나스닥은 2.37% 내린 24,186.78, 다우는 약 0.8% 내린 50,760.79에 마감했습니다. AI주 급락으로 주간 상승분이 사라졌고, 변동성지수(VIX)는 약 17% 뛰었습니다.",
+      "source": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+    },
+    {
+      "title": "미국 11월 고용 6천명 감소, 실업률 4.0%",
+      "summary": "미국 11월 일자리는 6천개 줄어 예상(약 9만개 증가)을 크게 밑돌았고, 9~10월 수치도 7만8천개 하향 수정됐습니다. 실업률은 4.0%로 내렸지만 구직 포기로 경제활동인구가 줄어든 영향입니다. 올해 세 번째 일자리 감소입니다.",
+      "source": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+    },
+    {
+      "title": "이번 주 FOMC(8~9일)·미국 CPI 발표",
+      "summary": "연준은 8~9일 FOMC를 열어(현재 3.75~4.00%) 0.25%포인트 인상 여부를 결정하며, 점도표와 워시 의장 발언이 주목됩니다. 같은 주 미국 소비자물가와 브로드컴 실적도 나옵니다. 한국은행은 지난달 26일 연 3.25%로 올렸습니다.",
+      "source": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+    },
+    {
+      "title": "원/달러 2년 2개월 만에 최저, 1,320원 하회",
+      "summary": "원/달러 환율은 12월 3일 장중 1,320원 아래로 내려가 2년 2개월 만의 최저를 기록했습니다. 수출 호조에 따른 달러 매도가 배경이며, 기사는 1,310~1,345원 범위의 등락을 예상했습니다. 11월 수출은 1,216억달러로 월간 최대였습니다.",
+      "source": "https://etoday.co.kr/news/view/2656584"
     },
     {
       "title": "서울 아파트값 94주 만에 하락 전환",
-      "summary": "12월 첫째 주 서울 아파트값이 0.01% 내려 94주 연속 상승을 멈췄습니다. 송파(-0.57%)·강남(-0.35%)·서초(-0.28%)가 크게 내렸고 마포도 하락 전환했지만, 노원은 0.21% 올랐습니다. 전셋값은 0.09% 올라 상승폭이 줄었습니다.",
+      "summary": "12월 첫째 주 서울 아파트값이 0.01% 내려 94주 연속 상승을 멈췄습니다. 송파(-0.57%)·강남(-0.35%)·서초(-0.28%)가 크게 내렸고 마포도 하락 전환했습니다. 전문가들은 비수기·세제 개편·금리 부담으로 연말까지 거래 소강을 예상합니다.",
       "source": "https://www.dailian.co.kr/news/view/1722983"
-    },
-    {
-      "title": "11월 소비자물가 2.7%, 근원물가는 2.9%로 상승",
-      "summary": "11월 소비자물가는 2.7% 올라 8월 3.1% 이후 석 달 연속 상승률이 낮아졌습니다. 다만 식료품·에너지 제외 근원물가는 2.9%로 전월보다 0.1%포인트 높아져 헤드라인을 웃돌았고, 가공식품(3.2%)·개인서비스(3.5%)가 높았습니다.",
-      "source": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448012"
-    },
-    {
-      "title": "11월 수출 1,216억달러, 월간 역대 최대",
-      "summary": "11월 수출은 1,216억4천만달러로 전년보다 100.2% 늘어 월간 최대를 기록했습니다. 반도체가 약 630억달러로 51.8%를 차지했고, 1~11월 누적 수출은 1조518억달러입니다.",
-      "source": "https://inews24.com/view/2032247"
-    },
-    {
-      "title": "한은 연 3.25%, 연준은 8~9일 FOMC",
-      "summary": "한국은행은 11월 26일 기준금리를 연 3.25%로 올렸습니다. 연준은 8~9일 FOMC를 열며(현재 3.75~4.00%), 월러 이사는 0.25%포인트 인상을 지지한다고 밝혔고 10월 말 선물시장은 12월 인상 확률을 80%대로 반영했습니다.",
-      "source": "https://www.money365.market/articles/fed-december-2026-meeting-preview"
-    },
-    {
-      "title": "뉴욕증시 12월 첫날 상승, 11월은 하락",
-      "summary": "12월 1일 미국 3대 지수가 모두 올랐고 다우는 6거래일 연속 상승했습니다. 11월 한 달간은 나스닥 3.8%, S&P500 3.1% 하락했습니다. 유가는 11월에 크게 내렸고 걸프 해운이 대체로 회복됐다는 보도가 있습니다.",
-      "source": "https://finviz.com/news/428862/tech-rally-drives-dow-to-6th-straight-win"
     }
   ],
   "trends": [
@@ -56,9 +56,9 @@
       "name": "삼성전자",
       "ticker": "005930",
       "market": "KR",
-      "thesis": "반도체 대표주로, 11월 반도체 수출이 약 630억달러로 역대 최대를 기록했고 코스피가 12월 3일까지 6거래일간 17% 넘게 반등했습니다.",
+      "thesis": "반도체 대표주로, 11월 반도체 수출이 약 630억달러로 역대 최대를 기록했지만 12월 4일 외국인 대규모 매도로 시장이 5% 급락했습니다.",
       "catalysts": "엔비디아 호실적 이후 메모리 수요 확인, 외국인 수급 전환 여부",
-      "risks": "기준금리 인상에 따른 투자심리 부담, AI 투자 둔화 우려 재부각 시 추가 하락 가능",
+      "risks": "AI주 매도가 이어지면 추가 하락 가능, 외국인 배당 역송금 시기 수급 부담, 금리 인상 부담",
       "horizon": "장기",
       "confidence": "보통"
     },
@@ -98,7 +98,7 @@
       "market": "US",
       "thesis": "3분기 매출이 1,158억달러로 컨센서스(약 1,090억달러대)를 넘었고 다음 분기 약 1,300억달러를 제시했지만, 18일 주가는 2.89% 내렸습니다.",
       "catalysts": "실적 후 주가 방향, 중국 데이터센터 매출 제외 전망의 변화, 경영진 교체 이후 사업 계획",
-      "risks": "호실적에도 주가가 하락할 만큼 AI 투자 사이클 우려가 크고, CEO 사임 뒤 CFO가 임시 CEO를 맡는 등 경영진 변화에 따른 불확실성이 있음",
+      "risks": "호실적에도 AI주 매도가 반복되고(12월 4일 나스닥 2.4% 하락), CEO 사임 뒤 경영진 변화에 따른 불확실성이 있음",
       "horizon": "단기",
       "confidence": "보통"
     }
@@ -126,35 +126,43 @@
       "horizon": "장기"
     }
   ],
-  "outlook": "국내 증시가 11월 중순 저점에서 6거래일 만에 17% 넘게 반등하고 수출이 사상 최대를 이어가는 반면, 금리는 오르고 서울 집값은 하락 전환해 자산별로 흐름이 갈리고 있습니다. 앞으로 1~3개월은 반도체 수출 호조가 주가 회복으로 이어지는지, 금리 인상이 부동산 조정을 키우는지 확인하는 구간으로 보입니다. 확인할 지표: 8~9일 연준 FOMC 결과, 12월 수출, 외국인 순매수 지속 여부, 근원물가(2.9%) 흐름과 한은의 추가 인상 신호, 대출금리 반영(코픽스 1~2개월 시차), 서울 아파트 주간 변동률(하락 확산 여부)과 전셋값. 주의: 국내 증시는 12월 4일, 미국 증시는 12월 2일 이후 마감과 최근 원/달러 환율(12월 1일 1,324~1,344원)은 검색으로 확인하지 못했습니다.",
+  "outlook": "국내외 증시가 11월 말~12월 초 급반등한 뒤 4일 AI주 매도로 크게 밀려, 변동성이 매우 큰 구간입니다. 반도체 수출 호조와 원화 강세는 버팀목이지만, 미국 고용 둔화 속 연준이 금리를 올리면 위험자산 부담이 커질 수 있습니다. 앞으로 1~3개월은 AI 투자 사이클에 대한 시장 판단과 한·미 금리 인상의 영향을 확인하는 구간으로 보입니다. 확인할 지표: 8~9일 FOMC 결과와 점도표, 미국 11월 소비자물가, 브로드컴 실적, 외국인 순매수 재개 여부, 원/달러 1,310~1,345원 범위 이탈 여부, 국내 근원물가(11월 2.9%), 서울 아파트 주간 변동률(하락 확산 여부). 주의: 국내 증시 4일 수치는 매체 간 차이가 있어 세계일보 보도를 따랐고, 원/달러 4일 종가는 확인하지 못했습니다.",
   "sources": [
     {
-      "title": "MTN 마감시황: 코스피 5500선 안착… 전력주 불기둥·반도체 강세 (12/3)",
+      "title": "세계일보: 코스피 5% 급락, 매도 사이드카 (12/4)",
+      "url": "https://www.segye.com/newsView/20261204511693"
+    },
+    {
+      "title": "MTN 마감시황: 잇단 매도 사이드카…양대시장 5% 급락 (12/4)",
+      "url": "https://news.mtn.co.kr/article/2026120416000154087"
+    },
+    {
+      "title": "MTN 마감시황: 코스피 5500선 안착 (12/3)",
       "url": "https://news.mtn.co.kr/article/2026120315431813184"
     },
     {
-      "title": "MTN 마감시황: 외국인 4거래일째 '사자'…코스피 5300선 회복 (12/2)",
-      "url": "https://news.mtn.co.kr/article/2026120216002098923"
+      "title": "How major US stock indexes fared Friday 12/4/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
     },
     {
-      "title": "데일리안: 94주간 오르던 서울 아파트값 상승세 '마침표'",
-      "url": "https://www.dailian.co.kr/news/view/1722983"
+      "title": "The Star: U.S. stocks close lower (12/4)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
     },
     {
-      "title": "MTN: 서울 아파트값 94주 연속 상승세 멈춰",
-      "url": "https://news.mtn.co.kr/article/2026120316103097641"
+      "title": "Fox Business: US economy unexpectedly shed 6,000 jobs in November",
+      "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
     },
     {
-      "title": "코리안센터: 강남3구·마용성 등 8개 지역 약세",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1449016"
+      "title": "Newsquawk: Week in Focus December 7-11th 2026",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
     },
     {
-      "title": "코리안센터: 11월 물가 3개월 연속 2% 중후반",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448012"
+      "title": "Finviz: The week ahead — Fed meeting, Broadcom earnings",
+      "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
     },
     {
-      "title": "코리안센터: 식료품및에너지제외지수 2.9% 상승",
-      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448047"
+      "title": "이투데이 환율마감: 원·달러 2년2개월만 최저 (12/3)",
+      "url": "https://etoday.co.kr/news/view/2656584"
     },
     {
       "title": "아이뉴스24: 韓 11월 수출 1216억달러 '역대 최대'",
@@ -165,28 +173,20 @@
       "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?depth=200690&menuNo=200690&nttId=11067084&programType=newsData&relate=Y"
     },
     {
-      "title": "Fed December 2026 Meeting: What the FOMC Will Weigh",
-      "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview"
+      "title": "코리안센터: 11월 물가 3개월 연속 2% 중후반",
+      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448012"
     },
     {
-      "title": "Finviz: Tech rally drives Dow to 6th straight win (12/1)",
-      "url": "https://finviz.com/news/428862/tech-rally-drives-dow-to-6th-straight-win"
+      "title": "데일리안: 94주간 오르던 서울 아파트값 상승세 '마침표'",
+      "url": "https://www.dailian.co.kr/news/view/1722983"
     },
     {
-      "title": "Zacks: Stock Market News for Dec 1, 2026",
-      "url": "https://www.zacks.com/stock/news/3037671/stock-market-news-for-dec-1-2026"
-    },
-    {
-      "title": "Khaleej Times: Oil and Gulf shipping (12/2)",
-      "url": "https://khaleejtimes.com/business/energy/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns"
+      "title": "더팩트: 서울 아파트값 하락 전환 전문가 전망",
+      "url": "https://news.tf.co.kr/read/ogmeta/2396832.htm"
     },
     {
       "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
-    },
-    {
-      "title": "하나은행: Daily FX (2026-12-01)",
-      "url": "https://biz.kebhana.com/cont/hanafx/file/Daily261201.pdf"
     }
   ]
 }
