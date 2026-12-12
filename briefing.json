@@ -1,7 +1,7 @@
 {
-  "day": "2026-12-12",
-  "generated_at": "2026-12-12T07:50:00+09:00",
-  "headline": "연준 기준금리 0.25%p 인상(4.00~4.25%), 내년 2회 추가 인상 시사 — 브로드컴 AI 매출 245% 급증",
+  "day": "2026-12-13",
+  "generated_at": "2026-12-13T07:50:00+09:00",
+  "headline": "서울 아파트값 0.05% 내려 2주째 하락, 미 11월 물가 3.7%·연준 인상에도 증시 보합 — 국내 증시 4일 이후 마감 미확인",
   "market": [
     {
       "title": "코스피 4일 5% 급락, 매도 사이드카 발동",
@@ -9,9 +9,9 @@
       "source": "https://www.segye.com/newsView/20261204511693"
     },
     {
-      "title": "뉴욕증시 AI주 이틀 매도 뒤 반등 시도",
-      "summary": "4일 나스닥이 2.37% 내린 데 이어 7일까지 AI주 중심 매도가 이틀 이어졌고, 8일에는 상승 출발했습니다. 미국 10년물 국채금리는 약 5.01%였고, 필라델피아 반도체지수는 3일 50일 이동평균이 200일선 아래로 내려가는 데드크로스가 나타났습니다.",
-      "source": "https://www.itv.com/news/2026-12-08/wall-street-opens-higher-ending-two-day-sell-off"
+      "title": "연준 인상 날 뉴욕증시 보합, 11월 물가 3.7%",
+      "summary": "연준이 금리를 올린 9일 S&P500은 0.01% 오른 7,258.07, 나스닥은 0.16% 오른 24,063.38로 보합 마감했고, S&P500은 10월 6일 고점보다 약 7% 낮습니다. 10일 발표된 미국 11월 소비자물가는 전월 대비 0.1% 내렸지만 전년 대비 3.7%, 근원물가는 2.9%였습니다.",
+      "source": "https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/"
     },
     {
       "title": "브로드컴 AI 반도체 매출 245% 급증",
@@ -29,9 +29,9 @@
       "source": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450612"
     },
     {
-      "title": "서울 아파트값 94주 만에 하락 전환",
-      "summary": "12월 첫째 주 서울 아파트값이 0.01% 내려 94주 연속 상승을 멈췄습니다. 송파(-0.57%)·강남(-0.35%)·서초(-0.28%)가 크게 내렸고 마포도 하락 전환했습니다. 전문가들은 비수기·세제 개편·금리 부담으로 연말까지 거래 소강을 예상합니다.",
-      "source": "https://www.dailian.co.kr/news/view/1722983"
+      "title": "서울 아파트값 0.05% 하락, 2주째 내림세",
+      "summary": "12월 7일 기준 서울 아파트값은 0.05% 내려 직전 주(-0.01%)보다 낙폭이 커지며 2주째 하락했습니다. 매수 심리가 둔화하고 관망세가 이어지며 강남3구·한강벨트 약세에 중하위권 지역의 상승세도 둔화했습니다.",
+      "source": "https://supple.kr/news/cmxh4obxm5u7vgl1gcm7yc9ti"
     }
   ],
   "trends": [
@@ -98,7 +98,7 @@
       "market": "US",
       "thesis": "3분기 매출이 1,158억달러로 컨센서스(약 1,090억달러대)를 넘었고 다음 분기 약 1,300억달러를 제시했지만, 18일 주가는 2.89% 내렸습니다.",
       "catalysts": "브로드컴 AI 매출 245% 증가로 확인된 AI 반도체 수요, 4분기 매출 전망(약 1,300억달러) 달성 여부, 금리 인상 국면의 성장주 평가",
-      "risks": "호실적에도 AI주 매도가 반복되고(12월 4일 나스닥 2.4% 하락), CEO 사임 뒤 경영진 변화에 따른 불확실성이 있음",
+      "risks": "호실적에도 AI주 매도가 반복되고, 분기 보고서 제출 지연 보도와 CEO 사임 뒤 경영진 변화에 따른 불확실성이 있음",
       "horizon": "단기",
       "confidence": "보통"
     }
@@ -107,7 +107,7 @@
     {
       "area": "서울 강북 외곽 중저가",
       "type": "아파트",
-      "thesis": "서울 전체가 하락 전환한 12월 첫째 주에도 노원(0.21%) 등 외곽 중저가 지역은 올랐고, 전셋값 상승(0.09%)이 매수를 받치는 \"생존 매수\" 흐름이 보도됩니다.",
+      "thesis": "서울 전체가 2주째 하락(12월 7일 기준 -0.05%)한 가운데 노원 등 외곽 중저가 지역은 앞서 상대적으로 강했지만, 최근 중하위권 지역 상승세도 둔화했다는 보도가 있습니다. 전셋값 상승이 매수를 받칠지가 관건입니다.",
       "risks": "서울 전체가 하락으로 돌아섰고 매매가격 전망 지수도 하락 우세여서 외곽으로 약세가 번질 수 있음",
       "horizon": "단기"
     },
@@ -126,8 +126,24 @@
       "horizon": "장기"
     }
   ],
-  "outlook": "연준이 금리를 4.00~4.25%로 올리고 내년 두 차례 추가 인상을 시사해, 한국(연 3.25%)과 미국 모두 긴축이 이어지는 국면입니다. 브로드컴 실적처럼 AI 반도체 수요는 강하지만 고금리 속 AI주 변동성이 커, 앞으로 1~3개월은 실적과 금리 부담 중 어느 쪽이 주가를 이끄는지 확인하는 구간으로 보입니다. 확인할 지표: 미국 10년물 금리(약 5%)와 달러 흐름, 미국 11월 소비자물가, 외국인 순매수 재개 여부, 원/달러 1,310원대 유지 여부, 국내 근원물가(11월 2.9%)와 한은 추가 인상 신호, 서울 아파트 주간 변동률과 토지거래허가구역 연장 여부(12월 31일 만료). 주의: 연준 금리 범위(4.00~4.25%)는 한 매체만 명시했고, 국내 증시 12월 7~11일 마감과 서울 아파트 12월 둘째 주 통계는 검색으로 확인하지 못했습니다.",
+  "outlook": "연준이 금리를 4.00~4.25%로 올리고 내년 두 차례 추가 인상을 시사해, 한국(연 3.25%)과 미국 모두 긴축이 이어지는 국면입니다. 브로드컴 실적처럼 AI 반도체 수요는 강하지만 고금리 속 AI주 변동성이 커, 앞으로 1~3개월은 실적과 금리 부담 중 어느 쪽이 주가를 이끄는지 확인하는 구간으로 보입니다. 확인할 지표: 미국 10년물 금리(약 5%)와 달러 흐름, 미국 물가(11월 3.7%, 근원 2.9%), 외국인 순매수 재개 여부, 원/달러 1,310원대 유지 여부, 국내 근원물가(11월 2.9%)와 한은 추가 인상 신호, 서울 아파트 주간 변동률과 토지거래허가구역 연장 여부(12월 31일 만료). 주의: 연준 금리 범위(4.00~4.25%)는 한 매체만 명시했고, 국내 증시 12월 7~11일과 미국 증시 10~11일 마감, 최근 원/달러 종가는 검색으로 확인하지 못했습니다.",
   "sources": [
+    {
+      "title": "Virginia Business/AP: S&P 500 finishes about flat after Fed raises rates (12/9)",
+      "url": "https://virginiabusiness.com/sp-500-finishes-about-flat-after-fed-raises-rates-flags-more-hikes/"
+    },
+    {
+      "title": "Stock Analysis: US inflation holds at 3.7% in November",
+      "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+    },
+    {
+      "title": "서플: 서울 아파트 매매가격 0.05%↓…2주째 하락",
+      "url": "https://supple.kr/news/cmxh4obxm5u7vgl1gcm7yc9ti"
+    },
+    {
+      "title": "코리안센터: 강남3구·한강벨트 약세에 중하위권 상승세도 둔화",
+      "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452308"
+    },
     {
       "title": "OPB/AP: The Federal Reserve raises key interest rate (12/9)",
       "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
@@ -211,18 +227,6 @@
     {
       "title": "뉴시스: 강남3구·용산구 토허구역 연장 (2026년 12월 31일까지)",
       "url": "https://www.newsis.com/view/NISX20250917_0003333383"
-    },
-    {
-      "title": "데일리안: 94주간 오르던 서울 아파트값 상승세 '마침표'",
-      "url": "https://www.dailian.co.kr/news/view/1722983"
-    },
-    {
-      "title": "더팩트: 서울 아파트값 하락 전환 전문가 전망",
-      "url": "https://news.tf.co.kr/read/ogmeta/2396832.htm"
-    },
-    {
-      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
     }
   ]
 }
