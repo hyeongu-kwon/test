@@ -12,7 +12,8 @@ RAW, OUT = os.path.join(HERE, "raw"), os.path.join(HERE, "png")
 os.makedirs(OUT, exist_ok=True)
 colors = json.load(open(os.path.join(HERE, "outline_colors.json")))
 EXPRS = ["basic", "happy", "flustered", "touched", "angry"]
-LABELS = {"basic": "기본", "happy": "신남", "flustered": "당황", "touched": "감동", "angry": "화남"}
+KID_EXTRA = ["sleepy", "eating", "wow", "crying", "love", "pout"]
+LABELS = {"sleepy": "졸림", "eating": "냠냠", "wow": "우와", "crying": "엉엉", "love": "하트", "pout": "삐짐", "basic": "기본", "happy": "신남", "flustered": "당황", "touched": "감동", "angry": "화남"}
 
 COLOR_PX, WHITE_PX, PAD = 18, 16, 6
 
@@ -51,7 +52,7 @@ def sticker(path, color):
 
 def main():
     for cid, color in colors.items():
-        for e in EXPRS:
+        for e in EXPRS + (KID_EXTRA if cid == 'mandu_kid' else []):
             sticker(os.path.join(RAW, f"{cid}_{e}.png"), color).save(os.path.join(OUT, f"{cid}_{e}.png"))
 
     # preview: original | 5 expressions
@@ -85,6 +86,22 @@ def main():
         for i, e in enumerate(EXPRS):
             paste(Image.open(os.path.join(OUT, f"{cid}_{e}.png")), 270 + (c + i) * cell, y)
     sheet.save(os.path.join(HERE, "preview_family.png"))
+
+    # kid sheet: all 11 expressions, larger
+    allk = EXPRS + KID_EXTRA
+    kc = 230
+    ks = Image.new("RGB", (40 + 6 * kc, 100 + 2 * (kc + 40)), "#FFF8EE")
+    kd = ImageDraw.Draw(ks)
+    kd.text((30, 24), "kid 표정 세트 (기본 5 + 아이 전용 6)", font=font_b, fill="#3B2A20")
+    for i, e in enumerate(allk):
+        r_, c_ = divmod(i, 6)
+        x, y = 20 + c_ * kc, 90 + r_ * (kc + 40)
+        kd.rounded_rectangle((x + 6, y, x + kc - 6, y + kc + 30), 18, fill="white" if e in EXPRS else "#FFF1D6")
+        img = Image.open(os.path.join(OUT, f"mandu_kid_{e}.png"))
+        img.thumbnail((kc - 30, kc - 30), Image.LANCZOS)
+        ks.paste(img, (int(x + (kc - img.width) / 2), int(y + 8 + (kc - 30 - img.height) / 2)), img)
+        kd.text((x + kc / 2, y + kc + 8), LABELS[e], font=font, fill="#8a6d55", anchor="mm")
+    ks.save(os.path.join(HERE, "preview_kid.png"))
 
 
 if __name__ == "__main__":

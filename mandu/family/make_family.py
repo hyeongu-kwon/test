@@ -13,6 +13,7 @@ INK = "#4A3426"
 CREAM_HI, CREAM_LO = "#FFFCF4", "#F2E6CE"
 FRILL, PLEAT = "#EFE2C6", "#D8C59F"
 EXPRS = ["basic", "happy", "flustered", "touched", "angry"]
+KID_EXTRA = ["sleepy", "eating", "wow", "crying", "love", "pout"]
 
 
 def rot(x, y, cx, cy, deg):
@@ -222,6 +223,54 @@ def face(expr, cx, cy, cheek, glass_color=None):
         s += (f'<g stroke="#E5383B" stroke-width="6" stroke-linecap="round" fill="none">'
               f'<path d="M{ax-12} {ay-2} q9 9 0 18"/><path d="M{ax+12} {ay-2} q-9 9 0 18"/>'
               f'<path d="M{ax-10} {ay-4} q10 -9 20 0"/><path d="M{ax-10} {ay+18} q10 9 20 0"/></g>')
+    elif expr == "sleepy":
+        s += "".join(f'<path d="M{x-15} {ey} Q{x} {ey+12} {x+15} {ey}" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>' for x in ex)
+        s += f'<ellipse cx="{cx}" cy="{my+2}" rx="9" ry="11" fill="#7A3B33" stroke="{INK}" stroke-width="4"/>'
+        s += cheeks()
+        s += (f'<path d="M{cx+30} {my-2} C{cx+34} {my+12} {cx+30} {my+22} {cx+26} {my+26}" fill="none" stroke="#9AD4F2" stroke-width="5" stroke-linecap="round"/>')
+        s += (f'<g font-family="DejaVu Sans" font-weight="bold" fill="#7C8FCB">'
+              f'<text x="{cx+46}" y="{cy-62}" font-size="44">Z</text>'
+              f'<text x="{cx+86}" y="{cy-92}" font-size="32">z</text></g>')
+    elif expr == "eating":
+        s += "".join(f'<path d="M{x-15} {ey+6} Q{x} {ey-16} {x+15} {ey+6}" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>' for x in ex)
+        s += "".join(f'<ellipse cx="{x}" cy="{cy+26}" rx="30" ry="22" fill="{cheek}" opacity="0.9"/>' for x in (cx - 90, cx + 90))
+        s += (f'<path d="M{cx-22} {my} q11 12 22 0 q11 12 22 0" fill="none" stroke="{INK}" stroke-width="5.5" stroke-linecap="round"/>')
+        s += "".join(f'<circle cx="{cx+dx}" cy="{my+dy}" r="{r}" fill="#E7B66B"/>' for dx, dy, r in [(30, 16, 5), (40, 4, 4), (-34, 14, 4)])
+        s += (f'<text x="{cx-150}" y="{cy-56}" font-family="DejaVu Sans" font-weight="bold" font-size="26" fill="#E58A3A" '
+              f'transform="rotate(-12 {cx-150} {cy-56})">nom</text>')
+    elif expr == "wow":
+        for x in ex:
+            s += f'<ellipse cx="{x}" cy="{ey}" rx="17" ry="20" fill="{INK}"/>'
+            s += f'<circle cx="{x-6}" cy="{ey-8}" r="7" fill="#fff"/><circle cx="{x+6}" cy="{ey+7}" r="3.5" fill="#fff"/>'
+        s += f'<ellipse cx="{cx}" cy="{my+6}" rx="15" ry="19" fill="#7A3B33" stroke="{INK}" stroke-width="5"/>'
+        s += cheeks()
+        s += "".join(f'<path d="M{cx+dx} {cy-78} l{lx} -22" stroke="#FFB13B" stroke-width="6" stroke-linecap="round"/>'
+                     for dx, lx in [(-40, -10), (0, 0), (40, 10)])
+    elif expr == "crying":
+        s += f'<path d="M{ex[0]-14} {ey-10} L{ex[0]+12} {ey} L{ex[0]-14} {ey+10}" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+        s += f'<path d="M{ex[1]+14} {ey-10} L{ex[1]-12} {ey} L{ex[1]+14} {ey+10}" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
+        s += (f'<path d="M{cx-30} {my-8} Q{cx} {my-18} {cx+30} {my-8} Q{cx+26} {my+30} {cx} {my+30} Q{cx-26} {my+30} {cx-30} {my-8} Z" '
+              f'fill="#7A3B33" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/>')
+        s += f'<ellipse cx="{cx}" cy="{my+20}" rx="14" ry="7" fill="#F2848D"/>'
+        for x, sx in ((ex[0], -1), (ex[1], 1)):
+            s += (f'<path d="M{x+4*sx} {ey+10} C{x+20*sx} {ey+30} {x+40*sx} {ey+40} {x+56*sx} {ey+70}" fill="none" '
+                  f'stroke="#8CCDF0" stroke-width="13" stroke-linecap="round" opacity="0.95"/>')
+        s += "".join(f'<ellipse cx="{x}" cy="{cy+28}" rx="22" ry="14" fill="{cheek}" opacity="0.7"/>' for x in (cx - 96, cx + 96))
+    elif expr == "love":
+        def heart(x, y, k, col):
+            return (f'<path transform="translate({x} {y}) scale({k})" d="M0 8 C-14 -6 -26 4 -18 16 L0 32 L18 16 C26 4 14 -6 0 8 Z" '
+                    f'fill="{col}"/>')
+        s += "".join(heart(x, ey - 18, 1.15, "#F0435E") for x in ex)
+        s += f'<path d="M{cx-20} {my-6} Q{cx} {my+14} {cx+20} {my-6}" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>'
+        s += cheeks()
+        s += heart(cx + 118, cy - 98, 0.8, "#FF8FA3") + heart(cx - 132, cy - 70, 0.6, "#FF8FA3")
+    elif expr == "pout":
+        s += "".join(f'<path d="M{x-14} {ey} L{x+14} {ey}" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>' for x in ex)
+        s += "".join(f'<circle cx="{x+8}" cy="{ey+6}" r="6" fill="{INK}"/>' for x in ex)
+        s += f'<path d="M{ex[0]-16} {ey-22} L{ex[0]+14} {ey-14}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+        s += f'<path d="M{ex[1]+16} {ey-22} L{ex[1]-14} {ey-14}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
+        s += "".join(f'<ellipse cx="{x}" cy="{cy+26}" rx="30" ry="22" fill="{cheek}" opacity="0.95"/>' for x in (cx - 90, cx + 90))
+        s += (f'<path d="M{cx-6} {my-8} q14 2 6 9 q10 3 -6 10" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>')
     if glass_color:
         s += glasses(cx, cy, glass_color)
     return s
@@ -252,7 +301,7 @@ if __name__ == "__main__":
     meta = {}
     for cid, body_fn, outline, cheek, gcol, *acc in CHARS:
         acc = acc[0] if acc else None
-        for expr in EXPRS:
+        for expr in EXPRS + (KID_EXTRA if cid == "mandu_kid" else []):
             body, (fx, fy), _top = body_fn(f"g_{cid}")
             k = 1.22 if body_fn is body_side else 1.32
             f_svg = f'<g transform="translate({fx} {fy}) scale({k}) translate({-fx} {-fy})">{face(expr, fx, fy, cheek, gcol)}</g>'
