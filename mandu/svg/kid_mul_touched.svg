@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="g_kid_mul" cx="45%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6EEF2"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="256" cy="456" rx="160" ry="15" fill="#000" opacity="0.10"/>
+  <path d="M84 340 C80 230 170 150 256 146 C342 150 432 230 428 340
+           C426 412 362 450 256 450 C150 450 86 412 84 340 Z"
+        fill="url(#g_kid_mul)" stroke="#B9C9D2" stroke-width="7"/>
+  <g fill="none" stroke="#B9C9D2" stroke-width="6" stroke-linecap="round">
+    <path d="M256 156 C232 180 204 200 178 214"/>
+    <path d="M256 156 C256 184 256 204 256 222"/>
+    <path d="M256 156 C280 180 308 200 334 214"/>
+  </g>
+  <ellipse cx="176" cy="242" rx="40" ry="20" fill="#fff" transform="rotate(-30 176 242)"/>
+  <ellipse cx="206" cy="214" rx="10" ry="6" fill="#fff"/>
+  <path d="M118 176 C130 194 136 204 136 214 A18 18 0 0 1 100 214 C100 204 106 194 118 176 Z"
+        fill="#9FD8F5" stroke="#6FB8DE" stroke-width="4"/>
+  <ellipse cx="112" cy="212" rx="4" ry="7" fill="#fff" opacity="0.8"/>
+<g><ellipse cx="194" cy="328" rx="20" ry="22" fill="#3B2A20"/><circle cx="187" cy="320" r="7" fill="#fff"/><circle cx="200" cy="335" r="3.5" fill="#fff"/><path d="M186 348 C180 378 188 398 194 408 C200 398 206 378 200 348 Z" fill="#9FD8F5" opacity="0.9"/><ellipse cx="318" cy="328" rx="20" ry="22" fill="#3B2A20"/><circle cx="311" cy="320" r="7" fill="#fff"/><circle cx="324" cy="335" r="3.5" fill="#fff"/><path d="M310 348 C304 378 312 398 318 408 C324 398 330 378 324 348 Z" fill="#9FD8F5" opacity="0.9"/><path d="M170 298 L216 284" stroke="#3B2A20" stroke-width="8" stroke-linecap="round"/><path d="M342 298 L296 284" stroke="#3B2A20" stroke-width="8" stroke-linecap="round"/><path d="M230 386 Q243 372 256 386 Q269 372 282 386" fill="none" stroke="#3B2A20" stroke-width="7" stroke-linecap="round"/><ellipse cx="146" cy="358" rx="26" ry="14" fill="#FF9AA2" opacity="0.7"/><ellipse cx="366" cy="358" rx="26" ry="14" fill="#FF9AA2" opacity="0.7"/><path d="M120 170 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6 l16 -6 Z" fill="#FFD66B"/><path d="M400 150 l4 11 l11 4 l-11 4 l-4 11 l-4 -11 l-11 -4 l11 -4 Z" fill="#FFD66B"/></g></svg>

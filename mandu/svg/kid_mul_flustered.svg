@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="g_kid_mul" cx="45%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6EEF2"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="256" cy="456" rx="160" ry="15" fill="#000" opacity="0.10"/>
+  <path d="M84 340 C80 230 170 150 256 146 C342 150 432 230 428 340
+           C426 412 362 450 256 450 C150 450 86 412 84 340 Z"
+        fill="url(#g_kid_mul)" stroke="#B9C9D2" stroke-width="7"/>
+  <g fill="none" stroke="#B9C9D2" stroke-width="6" stroke-linecap="round">
+    <path d="M256 156 C232 180 204 200 178 214"/>
+    <path d="M256 156 C256 184 256 204 256 222"/>
+    <path d="M256 156 C280 180 308 200 334 214"/>
+  </g>
+  <ellipse cx="176" cy="242" rx="40" ry="20" fill="#fff" transform="rotate(-30 176 242)"/>
+  <ellipse cx="206" cy="214" rx="10" ry="6" fill="#fff"/>
+  <path d="M118 176 C130 194 136 204 136 214 A18 18 0 0 1 100 214 C100 204 106 194 118 176 Z"
+        fill="#9FD8F5" stroke="#6FB8DE" stroke-width="4"/>
+  <ellipse cx="112" cy="212" rx="4" ry="7" fill="#fff" opacity="0.8"/>
+<g><circle cx="194" cy="328" r="22" fill="#fff" stroke="#3B2A20" stroke-width="6"/><circle cx="194" cy="328" r="8" fill="#3B2A20"/><circle cx="318" cy="328" r="22" fill="#fff" stroke="#3B2A20" stroke-width="6"/><circle cx="318" cy="328" r="8" fill="#3B2A20"/><path d="M170 298 L216 284" stroke="#3B2A20" stroke-width="8" stroke-linecap="round"/><path d="M342 298 L296 284" stroke="#3B2A20" stroke-width="8" stroke-linecap="round"/><path d="M222 380 q8.5 -10 17 0 t17 0 t17 0 t17 0" fill="none" stroke="#3B2A20" stroke-width="7" stroke-linecap="round"/><path d="M392 210 C404 232 410 244 410 256 A18 18 0 0 1 374 256 C374 244 380 232 392 210 Z" fill="#8FD0F2" stroke="#4FA3D1" stroke-width="4"/><path d="M130 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/><path d="M142 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/><path d="M154 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/><path d="M350 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/><path d="M362 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/><path d="M374 350 l-6 16" stroke="#FF7F8C" stroke-width="5" stroke-linecap="round"/></g></svg>
